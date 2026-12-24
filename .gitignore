@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+vendor/
+.tools/
+.runtime-logs/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Builds and coverage
+dist/
+build/
+coverage/
+.next/
+
+# Logs and local data
+*.log
+logs/
+data/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
